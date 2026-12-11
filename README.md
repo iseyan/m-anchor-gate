@@ -2,6 +2,8 @@
 
 [日本語](README.ja.md)
 
+This project applies or evaluates ideas from the [M-Anchor Framework](https://github.com/iseyan/m-anchor-framework). See the Framework README for the project map.
+
 Implementation records from **Demonstration 1 onward** for a state-preservation principle: selecting an action or producing a summary must not, by itself, eliminate unresolved candidates.
 
 The recorded design separates model proposals from host validation and authoritative storage. The conceptual framework and formal work remain in [m-anchor-framework](https://github.com/iseyan/m-anchor-framework).
