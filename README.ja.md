@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+[M-Anchor Framework](https://github.com/iseyan/m-anchor-framework/blob/main/README.ja.md)から派生したプロジェクトです。原則とプロジェクト全体の構成はFramework側にまとめています。
+
 **実証1号以降の、状態保存原理の実装と記録。** 対応の選択や要約の生成だけを理由に、未決の候補を消さないことを扱う。
 
 記録した設計では、モデルの提案、ホストの検査、正本ストアへの保存を分ける。概念体系と形式的な展開は [m-anchor-framework](https://github.com/iseyan/m-anchor-framework) に置く。
